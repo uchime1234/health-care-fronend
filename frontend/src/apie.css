@@ -1,0 +1,17 @@
+
+.millestone {
+    z-index: 400;
+}
+
+.vest{
+    z-index: 500;
+}
+
+.scrollbar-hide::-webkit-scrollbar{
+display: none;
+}
+
+.scrollbar-hide{
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}

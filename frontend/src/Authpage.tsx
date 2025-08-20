@@ -11,7 +11,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "./components/tabs"
 
 import { useNavigate } from "react-router-dom"
 
-const REACT_APP_API_URL="http://suzu.eba-zmtumt8k.eu-north-1.elasticbeanstalk.com"
+const REACT_APP_API_URL="http://victor-env.eba-zf8mbhrp.eu-north-1.elasticbeanstalk.com/"
 
 export default function AuthPage() {
   const [isLoading, setIsLoading] = useState(false)

@@ -5,7 +5,7 @@ import axios from "axios"
 import { useNavigate } from "react-router-dom"
 import "./apie.css"
 
-const REACT_APP_API_URL="http://suzu.eba-zmtumt8k.eu-north-1.elasticbeanstalk.com"
+const REACT_APP_API_URL="http://victor-env.eba-zf8mbhrp.eu-north-1.elasticbeanstalk.com/"
 // Types for our messages
 interface PredictionDetails {
   prediction_type: string
